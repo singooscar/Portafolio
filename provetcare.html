@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Caso de estudio PROVETCARE: diseño y prototipado de un sistema web para agendar citas veterinarias.">
+  <title>PROVETCARE — Caso de estudio | Portafolio de Oscar</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="pagina-caso">
+  <header class="encabezado">
+    <div class="contenedor encabezado-interior">
+      <a class="marca" href="index.html">Portafolio de Oscar</a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="menu-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+          <li><a class="activo" href="proyectos.html" aria-current="page">Proyectos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <div class="navegacion-retorno">
+      <a class="enlace-secundario" href="proyectos.html">&larr; Volver a Proyectos</a>
+    </div>
+
+    <section class="bloque-bienvenida" aria-labelledby="titulo-caso">
+      <span class="etiqueta-categoria">Proyecto universitario · Diciembre de 2025 · Diseño y prototipado</span>
+      <h1 id="titulo-caso">PROVETCARE</h1>
+      <p class="subtitulo-proyecto">Diseño de un sistema web para agendar citas veterinarias</p>
+      <p>
+        <strong>Créditos:</strong> Oscar Singo, con aportes de Dalia Rojas y Giuliana Freire.
+      </p>
+      <p>
+        PROVETCARE plantea una propuesta para agendar citas veterinarias en línea. El diseño permite que el cliente seleccione su mascota, el veterinario y un horario, y que el sistema compruebe la disponibilidad antes de registrar y confirmar la cita.
+      </p>
+      <ul class="lista-etiquetas" aria-label="Áreas del proyecto PROVETCARE">
+        <li>Diseño web</li>
+        <li>Modelado de datos</li>
+        <li>Wireframes</li>
+      </ul>
+    </section>
+
+    <section class="seccion seccion-separada" aria-labelledby="titulo-reto">
+      <h2 id="titulo-reto">1. El reto</h2>
+      <p>
+        En el proceso inicial, el cliente solicitaba la reserva por WhatsApp. Recepción debía revisar los horarios disponibles, pedir los datos necesarios, registrar la cita manualmente y enviar la confirmación por el mismo chat.
+      </p>
+      <p class="ultimo-parrafo">
+        Debido a esa dinámica, cada solicitud dependía de varios mensajes de ida y vuelta entre el cliente y la clínica. El objetivo académico consistió en definir cómo trasladar ese recorrido a la web documentando el flujo actual y el propuesto, el modelo de datos y los wireframes de pantalla.
+      </p>
+    </section>
+
+    <section class="seccion seccion-separada" aria-labelledby="titulo-propuesta">
+      <h2 id="titulo-propuesta">2. La propuesta: del chat a la reserva web</h2>
+      <p>
+        El cambio central consiste en validar la disponibilidad del horario antes de guardar la solicitud, reduciendo los pasos manuales de recepción.
+      </p>
+
+      <div class="tabla-contenedor" role="region" aria-labelledby="titulo-propuesta" tabindex="0">
+        <table class="tabla-caso">
+          <thead>
+            <tr>
+              <th scope="col">Momento</th>
+              <th scope="col">Proceso de partida (As-Is)</th>
+              <th scope="col">Proceso propuesto (To-Be)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Inicio</th>
+              <td>El cliente solicita la cita por WhatsApp.</td>
+              <td>El cliente ingresa al sitio web e inicia sesión o se registra.</td>
+            </tr>
+            <tr>
+              <th scope="row">Selección</th>
+              <td>Recepción revisa horarios disponibles y pide los datos.</td>
+              <td>El cliente elige su mascota, el veterinario y la fecha y hora.</td>
+            </tr>
+            <tr>
+              <th scope="row">Registro</th>
+              <td>Recepción anota la cita de forma manual.</td>
+              <td>El sistema comprueba la disponibilidad y registra la cita si está libre.</td>
+            </tr>
+            <tr>
+              <th scope="row">Confirmación</th>
+              <td>Recepción responde por chat con la confirmación.</td>
+              <td>El sistema muestra la confirmación inmediatamente tras el registro.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subtitulo-flujo">Recorrido de agendamiento propuesto</h3>
+      <ol class="flujo-pasos" aria-label="Flujo propuesto para reservar una cita">
+        <li class="flujo-paso">
+          <span class="paso-numero">Paso 1</span>
+          <strong>Iniciar sesión o registrarse</strong>
+          <p>El cliente accede con su cuenta o crea un registro nuevo para asociar sus mascotas.</p>
+        </li>
+        <li class="flujo-paso">
+          <span class="paso-numero">Paso 2</span>
+          <strong>Elegir mascota, veterinario y horario</strong>
+          <p>Desde el formulario web selecciona el paciente, el profesional y la fecha y hora de atención.</p>
+        </li>
+        <li class="flujo-paso">
+          <span class="paso-numero">Paso 3</span>
+          <strong>Comprobar disponibilidad</strong>
+          <p>El sistema verifica si el horario solicitado con ese veterinario sigue disponible.</p>
+          <div class="flujo-ramas">
+            <div class="rama-opcion rama-positiva">
+              <strong>Si el horario está libre</strong>
+              <p>Se registra la cita en el sistema y se muestra la confirmación al cliente.</p>
+            </div>
+            <div class="rama-opcion">
+              <strong>Si el horario está ocupado</strong>
+              <p>El cliente regresa a la selección para elegir otro horario disponible antes de guardar.</p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="seccion seccion-separada" aria-labelledby="titulo-datos">
+      <h2 id="titulo-datos">3. Modelo de datos</h2>
+      <p>
+        El modelo entidad-relación conecta los datos que el cliente elige en la interfaz con las validaciones necesarias para guardar la reserva. La entidad <strong>Cita</strong> actúa como eje al vincular al <strong>Usuario</strong>, la <strong>Mascota</strong> y el <strong>Veterinario</strong> junto con la fecha y hora de atención.
+      </p>
+
+      <div class="rejilla-dos">
+        <article class="bloque-info">
+          <h3>Usuario</h3>
+          <p>Identifica al cliente titular de la cuenta. Se relaciona con sus mascotas registradas y con las citas que solicita.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Mascota</h3>
+          <p>Representa al paciente que recibirá la atención. Debe pertenecer al usuario que realiza la solicitud y se asocia a cada cita.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Veterinario</h3>
+          <p>Identifica al profesional asignado. Sus citas registradas permiten comprobar si una fecha y hora continúan libres.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Cita</h3>
+          <p>Concentra la fecha y hora de atención y enlaza en un solo registro al usuario solicitante, la mascota y el veterinario.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-separada" aria-labelledby="titulo-pantallas">
+      <h2 id="titulo-pantallas">4. Diseño de pantallas</h2>
+      <p>
+        Los wireframes organizan la navegación desde la presentación informativa de la clínica hasta completar la tarea principal de agendamiento:
+      </p>
+
+      <div class="rejilla-dos">
+        <article class="bloque-info">
+          <h3>Inicio</h3>
+          <p>Presenta el sitio web de la veterinaria, resume la propuesta de atención en línea y ofrece acceso directo para iniciar el agendamiento.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Nosotros</h3>
+          <p>Ofrece información institucional sobre la clínica veterinaria para dar contexto y confianza antes de realizar una reserva.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Inicio de sesión</h3>
+          <p>Permite ingresar a la cuenta del cliente para recuperar sus datos y mascotas, además de dirigir hacia el registro a nuevos usuarios.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Agendar cita</h3>
+          <p>Guía en una sola vista la selección de mascota, veterinario, fecha y hora, permitiendo corregir el horario en caso de no estar disponible.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-entregables">
+      <h2 id="titulo-entregables">5. Entregables de diseño y prototipado</h2>
+      <p>
+        El alcance del proyecto corresponde a la fase académica de diseño y prototipado, articulada en tres artefactos complementarios:
+      </p>
+
+      <div class="rejilla-bloques">
+        <article class="bloque-info">
+          <h3>Flujos As-Is y To-Be</h3>
+          <p>Documentan paso a paso la atención inicial por WhatsApp y el nuevo recorrido web con validación previa de horarios.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Modelo entidad-relación</h3>
+          <p>Define la estructura de datos para relacionar usuarios, mascotas, veterinarios y horarios en cada cita.</p>
+        </article>
+
+        <article class="bloque-info">
+          <h3>Wireframes de interfaz</h3>
+          <p>Representan la distribución preliminar de las cuatro pantallas principales y la secuencia de interacción del cliente.</p>
+        </article>
+      </div>
+
+      <p class="nota-seguimiento">
+        En la planificación académica se estableció como indicador de seguimiento el porcentaje de artefactos aprobados sobre los planificados, manteniendo la evaluación enfocada en la coherencia entre procesos, datos e interfaz.
+      </p>
+
+      <div class="grupo-enlaces pie-caso">
+        <a class="boton-principal" href="proyectos.html">Volver a Proyectos</a>
+        <a class="enlace-secundario" href="index.html">Ir a Inicio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <p>&copy; 2026 Portafolio de Oscar — Estudiante de Negocios Digitales.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
