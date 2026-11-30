@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Caso de estudio PROVETCARE: diseño y prototipado de un sistema web para agendar citas veterinarias.">
+  <meta name="description"
+    content="Caso de estudio PROVETCARE: diseño y prototipado de un sistema web para agendar citas veterinarias.">
   <title>PROVETCARE — Caso de estudio | Portafolio de Oscar</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -37,7 +38,9 @@
         <strong>Créditos:</strong> Oscar Singo, con aportes de Dalia Rojas y Giuliana Freire.
       </p>
       <p>
-        PROVETCARE plantea una propuesta para agendar citas veterinarias en línea. El diseño permite que el cliente seleccione su mascota, el veterinario y un horario, y que el sistema compruebe la disponibilidad antes de registrar y confirmar la cita.
+        PROVETCARE plantea una propuesta para agendar citas veterinarias en línea. El diseño permite que el cliente
+        seleccione su mascota, el veterinario y un horario, y que el sistema compruebe la disponibilidad antes de
+        registrar y confirmar la cita.
       </p>
       <ul class="lista-etiquetas" aria-label="Áreas del proyecto PROVETCARE">
         <li>Diseño web</li>
@@ -46,20 +49,76 @@
       </ul>
     </section>
 
+    <section id="demostracion" class="seccion seccion-separada" aria-labelledby="titulo-demostracion">
+      <div class="encabezado-demostracion">
+        <h2 id="titulo-demostracion">Demostración de PROVETCARE</h2>
+        <span class="duracion-video">1:13</span>
+      </div>
+
+      <video
+        id="video-provetcare"
+        class="video-demostracion"
+        controls
+        muted
+        playsinline
+        preload="none"
+        poster="assets/img/provetcare-poster.jpg"
+        width="1280"
+        height="722"
+      >
+        <source src="assets/video/provetcare-demo.mp4" type="video/mp4">
+        Tu navegador no admite la reproducción de video HTML5. Puedes descargar el archivo en
+        <a href="assets/video/provetcare-demo.mp4">assets/video/provetcare-demo.mp4</a>.
+      </video>
+
+      <div class="acciones-video">
+        <a class="enlace-secundario" href="https://github.com/singooscar/PROVETCARE-APP" target="_blank"
+          rel="noopener noreferrer">
+          Ver código en GitHub
+        </a>
+      </div>
+    </section>
+
+    <section id="demostracion" class="seccion seccion-separada" aria-labelledby="titulo-demostracion">
+      <div class="encabezado-demostracion">
+        <h2 id="titulo-demostracion">Demostración de PROVETCARE</h2>
+        <span class="duracion-video">1:13</span>
+      </div>
+
+      <video id="video-provetcare" class="video-demostracion" controls playsinline preload="none"
+        poster="assets/img/provetcare-poster.jpg" width="1280" height="722">
+        <source src="assets/video/provetcare-demo.mp4" type="video/mp4">
+        Tu navegador no admite la reproducción de video HTML5. Puedes descargar el archivo en
+        <a href="assets/video/provetcare-demo.mp4">assets/video/provetcare-demo.mp4</a>.
+      </video>
+
+      <div class="acciones-video">
+        <a class="enlace-secundario" href="https://github.com/singooscar/PROVETCARE-APP" target="_blank"
+          rel="noopener noreferrer">
+          Ver código en GitHub
+        </a>
+      </div>
+      </section>
+
     <section class="seccion seccion-separada" aria-labelledby="titulo-reto">
       <h2 id="titulo-reto">1. El reto</h2>
       <p>
-        En el proceso inicial, el cliente solicitaba la reserva por WhatsApp. Recepción debía revisar los horarios disponibles, pedir los datos necesarios, registrar la cita manualmente y enviar la confirmación por el mismo chat.
+        En el proceso inicial, el cliente solicitaba la reserva por WhatsApp. Recepción debía revisar los horarios
+        disponibles, pedir los datos necesarios, registrar la cita manualmente y enviar la confirmación por el mismo
+        chat.
       </p>
       <p class="ultimo-parrafo">
-        Debido a esa dinámica, cada solicitud dependía de varios mensajes de ida y vuelta entre el cliente y la clínica. El objetivo académico consistió en definir cómo trasladar ese recorrido a la web documentando el flujo actual y el propuesto, el modelo de datos y los wireframes de pantalla.
+        Debido a esa dinámica, cada solicitud dependía de varios mensajes de ida y vuelta entre el cliente y la clínica.
+        El objetivo académico consistió en definir cómo trasladar ese recorrido a la web documentando el flujo actual y
+        el propuesto, el modelo de datos y los wireframes de pantalla.
       </p>
     </section>
 
     <section class="seccion seccion-separada" aria-labelledby="titulo-propuesta">
       <h2 id="titulo-propuesta">2. La propuesta: del chat a la reserva web</h2>
       <p>
-        El cambio central consiste en validar la disponibilidad del horario antes de guardar la solicitud, reduciendo los pasos manuales de recepción.
+        El cambio central consiste en validar la disponibilidad del horario antes de guardar la solicitud, reduciendo
+        los pasos manuales de recepción.
       </p>
 
       <div class="tabla-contenedor" role="region" aria-labelledby="titulo-propuesta" tabindex="0">
@@ -129,28 +188,35 @@
     <section class="seccion seccion-separada" aria-labelledby="titulo-datos">
       <h2 id="titulo-datos">3. Modelo de datos</h2>
       <p>
-        El modelo entidad-relación conecta los datos que el cliente elige en la interfaz con las validaciones necesarias para guardar la reserva. La entidad <strong>Cita</strong> actúa como eje al vincular al <strong>Usuario</strong>, la <strong>Mascota</strong> y el <strong>Veterinario</strong> junto con la fecha y hora de atención.
+        El modelo entidad-relación conecta los datos que el cliente elige en la interfaz con las validaciones necesarias
+        para guardar la reserva. La entidad <strong>Cita</strong> actúa como eje al vincular al
+        <strong>Usuario</strong>, la <strong>Mascota</strong> y el <strong>Veterinario</strong> junto con la fecha y
+        hora de atención.
       </p>
 
       <div class="rejilla-dos">
         <article class="bloque-info">
           <h3>Usuario</h3>
-          <p>Identifica al cliente titular de la cuenta. Se relaciona con sus mascotas registradas y con las citas que solicita.</p>
+          <p>Identifica al cliente titular de la cuenta. Se relaciona con sus mascotas registradas y con las citas que
+            solicita.</p>
         </article>
 
         <article class="bloque-info">
           <h3>Mascota</h3>
-          <p>Representa al paciente que recibirá la atención. Debe pertenecer al usuario que realiza la solicitud y se asocia a cada cita.</p>
+          <p>Representa al paciente que recibirá la atención. Debe pertenecer al usuario que realiza la solicitud y se
+            asocia a cada cita.</p>
         </article>
 
         <article class="bloque-info">
           <h3>Veterinario</h3>
-          <p>Identifica al profesional asignado. Sus citas registradas permiten comprobar si una fecha y hora continúan libres.</p>
+          <p>Identifica al profesional asignado. Sus citas registradas permiten comprobar si una fecha y hora continúan
+            libres.</p>
         </article>
 
         <article class="bloque-info">
           <h3>Cita</h3>
-          <p>Concentra la fecha y hora de atención y enlaza en un solo registro al usuario solicitante, la mascota y el veterinario.</p>
+          <p>Concentra la fecha y hora de atención y enlaza en un solo registro al usuario solicitante, la mascota y el
+            veterinario.</p>
         </article>
       </div>
     </section>
@@ -158,28 +224,33 @@
     <section class="seccion seccion-separada" aria-labelledby="titulo-pantallas">
       <h2 id="titulo-pantallas">4. Diseño de pantallas</h2>
       <p>
-        Los wireframes organizan la navegación desde la presentación informativa de la clínica hasta completar la tarea principal de agendamiento:
+        Los wireframes organizan la navegación desde la presentación informativa de la clínica hasta completar la tarea
+        principal de agendamiento:
       </p>
 
       <div class="rejilla-dos">
         <article class="bloque-info">
           <h3>Inicio</h3>
-          <p>Presenta el sitio web de la veterinaria, resume la propuesta de atención en línea y ofrece acceso directo para iniciar el agendamiento.</p>
+          <p>Presenta el sitio web de la veterinaria, resume la propuesta de atención en línea y ofrece acceso directo
+            para iniciar el agendamiento.</p>
         </article>
 
         <article class="bloque-info">
           <h3>Nosotros</h3>
-          <p>Ofrece información institucional sobre la clínica veterinaria para dar contexto y confianza antes de realizar una reserva.</p>
+          <p>Ofrece información institucional sobre la clínica veterinaria para dar contexto y confianza antes de
+            realizar una reserva.</p>
         </article>
 
         <article class="bloque-info">
           <h3>Inicio de sesión</h3>
-          <p>Permite ingresar a la cuenta del cliente para recuperar sus datos y mascotas, además de dirigir hacia el registro a nuevos usuarios.</p>
+          <p>Permite ingresar a la cuenta del cliente para recuperar sus datos y mascotas, además de dirigir hacia el
+            registro a nuevos usuarios.</p>
         </article>
 
         <article class="bloque-info">
           <h3>Agendar cita</h3>
-          <p>Guía en una sola vista la selección de mascota, veterinario, fecha y hora, permitiendo corregir el horario en caso de no estar disponible.</p>
+          <p>Guía en una sola vista la selección de mascota, veterinario, fecha y hora, permitiendo corregir el horario
+            en caso de no estar disponible.</p>
         </article>
       </div>
     </section>
@@ -187,13 +258,15 @@
     <section class="seccion" aria-labelledby="titulo-entregables">
       <h2 id="titulo-entregables">5. Entregables de diseño y prototipado</h2>
       <p>
-        El alcance del proyecto corresponde a la fase académica de diseño y prototipado, articulada en tres artefactos complementarios:
+        El alcance del proyecto corresponde a la fase académica de diseño y prototipado, articulada en tres artefactos
+        complementarios:
       </p>
 
       <div class="rejilla-bloques">
         <article class="bloque-info">
           <h3>Flujos As-Is y To-Be</h3>
-          <p>Documentan paso a paso la atención inicial por WhatsApp y el nuevo recorrido web con validación previa de horarios.</p>
+          <p>Documentan paso a paso la atención inicial por WhatsApp y el nuevo recorrido web con validación previa de
+            horarios.</p>
         </article>
 
         <article class="bloque-info">
@@ -203,12 +276,14 @@
 
         <article class="bloque-info">
           <h3>Wireframes de interfaz</h3>
-          <p>Representan la distribución preliminar de las cuatro pantallas principales y la secuencia de interacción del cliente.</p>
+          <p>Representan la distribución preliminar de las cuatro pantallas principales y la secuencia de interacción
+            del cliente.</p>
         </article>
       </div>
 
       <p class="nota-seguimiento">
-        En la planificación académica se estableció como indicador de seguimiento el porcentaje de artefactos aprobados sobre los planificados, manteniendo la evaluación enfocada en la coherencia entre procesos, datos e interfaz.
+        En la planificación académica se estableció como indicador de seguimiento el porcentaje de artefactos aprobados
+        sobre los planificados, manteniendo la evaluación enfocada en la coherencia entre procesos, datos e interfaz.
       </p>
 
       <div class="grupo-enlaces pie-caso">
