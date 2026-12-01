@@ -4,12 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portafolio universitario de Oscar, estudiante de Negocios Digitales.">
+  <meta name="description" content="Portafolio universitario de Oscar Singo, estudiante de Negocios Digitales.">
   <title>Inicio | Portafolio de Oscar</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 
-<body class="pagina-inicio">
+<body>
+  <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido principal</a>
+
   <header class="encabezado">
     <div class="contenedor encabezado-interior">
       <a class="marca" href="index.html">Portafolio de Oscar</a>
@@ -19,19 +21,20 @@
           <li><a class="activo" href="index.html" aria-current="page">Inicio</a></li>
           <li><a href="sobre-mi.html">Sobre mí</a></li>
           <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="multimedia.html">Multimedia</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main class="contenedor">
+  <main id="contenido-principal" class="contenedor">
     <section class="bloque-bienvenida hero-inicio" aria-labelledby="titulo-bienvenida">
-      <div class="hero-texto">
+      <div>
         <span class="etiqueta-categoria">Negocios Digitales</span>
-        <h1 id="titulo-bienvenida">Bienvenido al Portafolio de Oscar</h1>
+        <h1 id="titulo-bienvenida">Hola, soy Oscar Singo</h1>
         <p>
-          Este es mi espacio universitario donde presento mi formación en estrategia digital, análisis y desarrollo web,
-          con una identidad visual sobria inspirada en la portada de <em>Génesis</em>.
+          Estudio Negocios Digitales y aquí comparto los proyectos que hago en la carrera. Para diseñar este sitio tomé el azul oscuro de la portada de <em>Génesis</em> de Peso Pluma como base, el lavanda para el texto y el rosa para destacar los botones.
         </p>
         <a class="boton-principal" href="proyectos.html">Ver proyectos</a>
       </div>
@@ -40,29 +43,27 @@
         <img
           src="assets/img/portada-genesis.jpg"
           alt="Portada del álbum Génesis de Peso Pluma"
-          width="1024"
-          height="1024"
+          width="800"
+          height="800"
         >
       </figure>
     </section>
 
-    <section id="proyecto-destacado" class="seccion seccion-separada" aria-labelledby="titulo-destacado">
+    <section id="proyecto-destacado" class="seccion-separada" aria-labelledby="titulo-destacado">
       <span class="etiqueta-categoria">Proyecto destacado</span>
-      <h2 id="titulo-destacado">Trabajo seleccionado</h2>
+      <h2 id="titulo-destacado">PROVETCARE</h2>
 
       <article class="tarjeta-proyecto">
-        <div class="tarjeta-proyecto-cuerpo">
-          <h3>PROVETCARE</h3>
-          <p class="subtitulo-proyecto">Diseño de un sistema web para citas veterinarias</p>
-          <p>
-            Proyecto universitario que propone llevar a la web las citas veterinarias gestionadas por WhatsApp. Diseñamos el flujo de agendamiento, el modelo de datos y los wireframes para elegir mascota, veterinario y horario.
-          </p>
-          <ul class="lista-etiquetas" aria-label="Etiquetas del proyecto">
-            <li>Diseño web</li>
-            <li>Modelado de datos</li>
-            <li>Wireframes</li>
-          </ul>
-        </div>
+        <h3>Citas veterinarias en la web</h3>
+        <p class="subtitulo-proyecto">Diseño de un sistema web para citas veterinarias</p>
+        <p>
+          En este proyecto universitario propusimos pasar a la web las citas que una veterinaria atendía por WhatsApp. Diseñamos el flujo de reserva, el modelo de datos y los bocetos de pantalla para elegir mascota, veterinario y horario.
+        </p>
+        <ul class="lista-etiquetas" aria-label="Etiquetas del proyecto">
+          <li>Diseño web</li>
+          <li>Modelado de datos</li>
+          <li>Wireframes</li>
+        </ul>
         <div class="grupo-enlaces">
           <a class="boton-principal" href="provetcare.html">Ver caso de estudio</a>
           <a class="enlace-secundario" href="provetcare.html#demostracion">Ver demostración</a>
@@ -70,23 +71,22 @@
       </article>
     </section>
 
-    <section id="proyectos" class="seccion" aria-labelledby="titulo-enfoque">
-      <h2 id="titulo-enfoque">Áreas del portafolio</h2>
+    <section id="proyectos" aria-labelledby="titulo-enfoque">
+      <h2 id="titulo-enfoque">Qué hay en este sitio</h2>
       <div class="rejilla-bloques">
         <article class="bloque-info">
-          <h3>Perfil universitario</h3>
-          <p>Formación en Negocios Digitales orientada a estrategia comercial, comunicación y herramientas tecnológicas.
-          </p>
+          <h3>Sobre mí</h3>
+          <p>Qué estudio, qué temas me interesan de Negocios Digitales y qué herramientas practico en clase.</p>
         </article>
 
         <article class="bloque-info">
-          <h3>Proyectos académicos</h3>
-          <p>Trabajos prácticos documentados desde su concepto visual hasta su implementación en la web.</p>
+          <h3>Proyectos</h3>
+          <p>El caso completo de PROVETCARE con su video de demostración y cómo construí este portafolio.</p>
         </article>
 
         <article class="bloque-info">
-          <h3>Identidad visual</h3>
-          <p>Composición minimalista construida con contrastes nocturnos, matices lavanda y acentos rosados.</p>
+          <h3>Multimedia y contacto</h3>
+          <p>La portada, la fotografía y el artículo que tomé como referencia visual, además de mi acceso de contacto por correo y mi GitHub.</p>
         </article>
       </div>
     </section>
@@ -94,7 +94,7 @@
 
   <footer class="pie-pagina">
     <div class="contenedor">
-      <p>&copy; 2026 Portafolio de Oscar — Estudiante de Negocios Digitales.</p>
+      <p>&copy; 2026 Oscar Singo — Estudiante de Negocios Digitales.</p>
     </div>
   </footer>
 </body>

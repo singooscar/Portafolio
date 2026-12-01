@@ -4,12 +4,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Proyectos destacados del Portafolio de Oscar: PROVETCARE y diseño web universitario.">
+  <meta name="description" content="Proyectos del Portafolio de Oscar: PROVETCARE y diseño web universitario.">
   <title>Proyectos | Portafolio de Oscar</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 
-<body class="pagina-proyectos">
+<body>
+  <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido principal</a>
+
   <header class="encabezado">
     <div class="contenedor encabezado-interior">
       <a class="marca" href="index.html">Portafolio de Oscar</a>
@@ -19,37 +21,37 @@
           <li><a href="index.html">Inicio</a></li>
           <li><a href="sobre-mi.html">Sobre mí</a></li>
           <li><a class="activo" href="proyectos.html" aria-current="page">Proyectos</a></li>
+          <li><a href="multimedia.html">Multimedia</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main class="contenedor">
+  <main id="contenido-principal" class="contenedor">
     <section class="bloque-bienvenida" aria-labelledby="titulo-proyectos">
       <span class="etiqueta-categoria">Trabajos Universitarios</span>
-      <h1 id="titulo-proyectos">Proyectos destacados</h1>
+      <h1 id="titulo-proyectos">Proyectos</h1>
       <p class="ultimo-parrafo">
-        Selección de proyectos académicos enfocados en análisis de procesos, modelado de información y diseño de interfaces web.
+        Aquí explico los proyectos que he realizado en la universidad: qué problema encontramos, cómo lo resolvimos y qué construí en cada entrega.
       </p>
     </section>
 
-    <section class="seccion seccion-separada" aria-labelledby="titulo-destacados">
+    <section class="seccion-separada" aria-labelledby="titulo-destacados">
       <span class="etiqueta-categoria">Proyecto destacado</span>
       <h2 id="titulo-destacados">Caso principal</h2>
 
       <article class="tarjeta-proyecto">
-        <div class="tarjeta-proyecto-cuerpo">
-          <h3>PROVETCARE</h3>
-          <p class="subtitulo-proyecto">Diseño de un sistema web para citas veterinarias</p>
-          <p>
-            Proyecto universitario que propone llevar a la web las citas veterinarias gestionadas por WhatsApp. Diseñamos el flujo de agendamiento, el modelo de datos y los wireframes para elegir mascota, veterinario y horario.
-          </p>
-          <ul class="lista-etiquetas" aria-label="Etiquetas de PROVETCARE">
-            <li>Diseño web</li>
-            <li>Modelado de datos</li>
-            <li>Wireframes</li>
-          </ul>
-        </div>
+        <h3>PROVETCARE</h3>
+        <p class="subtitulo-proyecto">Diseño de un sistema web para citas veterinarias</p>
+        <p>
+          En equipo propusimos llevar a la web las citas veterinarias que antes se pedían por WhatsApp. Diseñamos el flujo de reserva, el modelo de datos y los bocetos de pantalla para elegir mascota, veterinario y horario.
+        </p>
+        <ul class="lista-etiquetas" aria-label="Etiquetas de PROVETCARE">
+          <li>Diseño web</li>
+          <li>Modelado de datos</li>
+          <li>Wireframes</li>
+        </ul>
         <div class="grupo-enlaces">
           <a class="boton-principal" href="provetcare.html">Ver caso de estudio</a>
           <a class="enlace-secundario" href="provetcare.html#demostracion">Ver demostración</a>
@@ -57,12 +59,12 @@
       </article>
     </section>
 
-    <section class="seccion" aria-labelledby="titulo-otros-proyectos">
-      <h2 id="titulo-otros-proyectos">Diseño de este portafolio</h2>
+    <section aria-labelledby="titulo-otros-proyectos">
+      <h2 id="titulo-otros-proyectos">Este portafolio web</h2>
       <article class="bloque-info">
-        <h3>Portafolio de Oscar — Identidad inspirada en Génesis</h3>
+        <h3>Portafolio de Oscar — Diseño inspirado en Génesis</h3>
         <p>
-          Desarrollo de este sitio personal con HTML5 semántico y un único archivo CSS propio. Tomé como referencia la atmósfera oscura, los tonos lavanda y los reflejos rosados de la portada de <em>Génesis</em> para definir las variables de color, la jerarquía tipográfica y una lectura limpia tanto en celular como en escritorio.
+          Armé este sitio con HTML5 y un solo archivo CSS para publicar mis trabajos en GitHub Pages. Tomé el azul casi negro de la portada de <em>Génesis</em> de Peso Pluma como fondo, usé el lavanda para que los textos se lean bien y dejé el rosa para destacar los botones principales.
         </p>
         <ul class="lista-etiquetas" aria-label="Etiquetas del portafolio">
           <li>HTML5 semántico</li>
@@ -75,7 +77,7 @@
 
   <footer class="pie-pagina">
     <div class="contenedor">
-      <p>&copy; 2026 Portafolio de Oscar — Estudiante de Negocios Digitales.</p>
+      <p>&copy; 2026 Oscar Singo — Estudiante de Negocios Digitales.</p>
     </div>
   </footer>
 </body>

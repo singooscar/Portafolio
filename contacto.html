@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto — Solicitud de información por correo y perfil de GitHub de Oscar Singo.">
+  <title>Contacto | Portafolio de Oscar</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+  <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado-interior">
+      <a class="marca" href="index.html">Portafolio de Oscar</a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="menu-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="multimedia.html">Multimedia</a></li>
+          <li><a class="activo" href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="contenedor">
+    <section class="bloque-bienvenida" aria-labelledby="titulo-contacto">
+      <span class="etiqueta-categoria">Contacto</span>
+      <h1 id="titulo-contacto">Hablemos</h1>
+      <p class="ultimo-parrafo">
+        Si quieres escribirme por un trabajo de la universidad, colaborar en un proyecto o comentarme algo sobre este sitio, puedes enviarme un correo o visitar mi GitHub.
+      </p>
+    </section>
+
+    <section class="seccion-separada" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Solicitar información</h2>
+
+      <div class="tarjeta-proyecto contenedor-formulario">
+        <form
+          id="formulario-contacto"
+          class="formulario-contacto"
+          action="mailto:oscarsingo20004@gmail.com"
+          method="GET"
+        >
+          <div class="campo-formulario">
+            <label class="etiqueta-campo" for="nombre-contacto">Nombre</label>
+            <input
+              class="control-campo"
+              type="text"
+              id="nombre-contacto"
+              name="nombre"
+              autocomplete="name"
+              minlength="2"
+              maxlength="100"
+              required
+            >
+          </div>
+
+          <div class="campo-formulario">
+            <label class="etiqueta-campo" for="correo-contacto">Correo para responder</label>
+            <input
+              class="control-campo"
+              type="email"
+              id="correo-contacto"
+              name="correo"
+              autocomplete="email"
+              maxlength="120"
+              required
+              aria-describedby="nota-correo"
+            >
+            <p id="nota-correo" class="ayuda-campo">Usaré tu correo para responder a tu consulta</p>
+          </div>
+
+          <div class="campo-formulario">
+            <label class="etiqueta-campo" for="mensaje-contacto">Mensaje</label>
+            <textarea
+              class="control-campo area-mensaje"
+              id="mensaje-contacto"
+              name="body"
+              rows="5"
+              minlength="10"
+              maxlength="1500"
+              required
+            ></textarea>
+          </div>
+
+          <div class="grupo-enlaces acciones-formulario">
+            <button class="boton-principal boton-enviar" type="submit">
+              Solicitar información por correo
+            </button>
+            <span class="nota-boton">
+              Abrirá la aplicación de correo de tu dispositivo con los datos escritos arriba.
+            </span>
+          </div>
+
+          <p id="estado-correo" class="estado-correo" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-github">
+      <h2 id="titulo-github">Código y repositorios</h2>
+
+      <article class="tarjeta-proyecto tarjeta-contacto">
+        <div>
+          <h3>GitHub</h3>
+          <p>Aquí subo el código de este portafolio y de mis entregas universitarias.</p>
+          <p class="dato-contacto">github.com/singooscar</p>
+        </div>
+        <div class="grupo-enlaces">
+          <a
+            class="enlace-secundario"
+            href="https://github.com/singooscar"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver mi GitHub
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <p>&copy; 2026 Oscar Singo — Estudiante de Negocios Digitales.</p>
+    </div>
+  </footer>
+
+  <script src="js/contacto.js"></script>
+</body>
+
+</html>
