@@ -1,3 +1,4 @@
+/* [TODO EL SITIO - COLORES, FUENTE Y ANCHO] */
 :root {
   --fondo: #090E20;
   --indigo: #45476B;
@@ -11,6 +12,7 @@
   --ancho-maximo: 1200px;
 }
 
+/* [TODO EL SITIO - BASE, IMÁGENES Y CONTENEDOR] */
 *,
 *::before,
 *::after {
@@ -48,6 +50,7 @@ video {
   padding-inline: clamp(20px, 4vw, 40px);
 }
 
+/* [TODO EL SITIO - ENFOQUE CON TECLADO Y ENLACE SALTAR] */
 a:focus-visible,
 button:focus-visible,
 video:focus-visible,
@@ -77,6 +80,7 @@ iframe:focus-visible,
   outline-offset: 3px;
 }
 
+/* [BARRA SUPERIOR - LOGO Y MENÚ DE NAVEGACIÓN] */
 .encabezado {
   background-color: var(--fondo);
   border-bottom: 1px solid var(--indigo);
@@ -138,6 +142,7 @@ iframe:focus-visible,
   text-underline-offset: 0.45rem;
 }
 
+/* [TODO EL SITIO - TÍTULOS Y PÁRRAFOS] */
 main {
   flex: 1;
   padding-block: clamp(3rem, 7vw, 5.5rem) 4.5rem;
@@ -188,12 +193,14 @@ strong {
   margin-bottom: 0;
 }
 
+/* [TODAS LAS PÁGINAS - SECCIÓN DE BIENVENIDA] */
 .bloque-bienvenida {
   padding-bottom: clamp(3rem, 6vw, 4.5rem);
   margin-bottom: clamp(3rem, 6vw, 4.5rem);
   border-bottom: 1px solid var(--indigo);
 }
 
+/* [INICIO Y MULTIMEDIA - PORTADA DE GÉNESIS] */
 .hero-inicio {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(280px, 380px);
@@ -215,12 +222,14 @@ strong {
   object-fit: cover;
 }
 
+/* [TODAS LAS PÁGINAS - SEPARADOR DE SECCIONES] */
 .seccion-separada {
   padding-bottom: clamp(2.75rem, 5vw, 4rem);
   margin-bottom: clamp(2.75rem, 5vw, 4rem);
   border-bottom: 1px solid var(--indigo);
 }
 
+/* [PÁGINA SOBRE MÍ - FOTO Y PERFIL] */
 .perfil-sobre-mi {
   display: grid;
   grid-template-columns: 200px minmax(0, 1fr);
@@ -236,6 +245,7 @@ strong {
   border: 1.5px solid var(--indigo);
 }
 
+/* [TODO EL SITIO - BOTONES, ENLACES Y ETIQUETAS] */
 .etiqueta-categoria {
   display: block;
   margin-bottom: 0.75rem;
@@ -300,6 +310,7 @@ strong {
   color: var(--texto);
 }
 
+/* [INICIO, PROYECTOS Y CONTACTO - TARJETAS] */
 .tarjeta-proyecto {
   background-color: var(--superficie);
   border: 1px solid var(--indigo);
@@ -312,6 +323,7 @@ strong {
   margin-bottom: 0.3rem;
 }
 
+/* [INICIO, PROYECTOS Y PROVETCARE - ETIQUETAS DE PROYECTO] */
 .lista-etiquetas {
   list-style: none;
   display: flex;
@@ -332,6 +344,7 @@ strong {
   color: var(--indigo);
 }
 
+/* [INICIO, SOBRE MÍ, PROYECTOS Y PROVETCARE - COLUMNAS Y LISTAS] */
 .rejilla-bloques {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -368,6 +381,7 @@ strong {
   margin-top: 0.45rem;
 }
 
+/* [PÁGINA PROVETCARE - VIDEO DE DEMOSTRACIÓN] */
 .navegacion-retorno {
   margin-bottom: 1.5rem;
 }
@@ -406,6 +420,7 @@ strong {
   margin-top: 0.85rem;
 }
 
+/* [PÁGINA PROVETCARE - TABLA AS-IS Y TO-BE] */
 .tabla-contenedor {
   width: 100%;
   overflow-x: auto;
@@ -450,6 +465,7 @@ strong {
   border-bottom: none;
 }
 
+/* [PÁGINA PROVETCARE - FLUJO DE PASOS Y CIERRE] */
 .subtitulo-flujo {
   margin-top: 2rem;
   margin-bottom: 1rem;
@@ -531,6 +547,7 @@ strong {
   border-top: 1px solid var(--indigo);
 }
 
+/* [PÁGINA MULTIMEDIA - PORTADA Y ARTÍCULO PITCHFORK] */
 .bloque-portada-multimedia {
   display: grid;
   grid-template-columns: minmax(240px, 340px) minmax(0, 1fr);
@@ -565,6 +582,7 @@ strong {
   font-size: 0.95rem;
 }
 
+/* [PÁGINA CONTACTO - TARJETA GITHUB Y FORMULARIO] */
 .tarjeta-contacto {
   display: flex;
   flex-direction: column;
@@ -656,6 +674,168 @@ strong {
   color: var(--texto);
 }
 
+/* [PÁGINA CONTACTO - GRUPOS CHOICE Y CHECKBOX] */
+.grupos-seleccion {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.grupo-opciones {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  min-width: 0;
+  background-color: var(--fondo);
+  border: 1px solid var(--indigo);
+  border-radius: 6px;
+}
+
+.grupo-opciones legend {
+  padding: 0 0.35rem;
+}
+
+.lista-opciones {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.55rem;
+}
+
+.opcion-seleccion {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  min-height: 32px;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--texto-secundario);
+  cursor: pointer;
+  transition: color 175ms ease;
+}
+
+.opcion-seleccion:hover {
+  color: var(--texto);
+}
+
+.opcion-seleccion input[type="radio"],
+.opcion-seleccion input[type="checkbox"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0.18rem 0 0;
+  flex-shrink: 0;
+  accent-color: var(--acento);
+  cursor: pointer;
+}
+
+.opcion-seleccion input[type="radio"]:focus-visible,
+.opcion-seleccion input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+
+/* [PÁGINA CONTACTO - MODAL DE ERRORES] */
+.modal-fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgba(9, 14, 32, 0.82);
+}
+
+.modal-fondo[hidden] {
+  display: none;
+}
+
+.modal-caja {
+  width: 100%;
+  max-width: 30rem;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--superficie);
+  color: var(--texto);
+  border: 1px solid var(--indigo);
+  border-radius: 8px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+}
+
+.modal-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--indigo);
+}
+
+.modal-titulo {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--texto);
+}
+
+.modal-cerrar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background-color: transparent;
+  color: var(--texto-secundario);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 175ms ease, border-color 175ms ease;
+}
+
+.modal-cerrar:hover {
+  color: var(--texto);
+  border-color: var(--indigo);
+}
+
+.modal-cuerpo {
+  padding: 1.15rem 1.25rem;
+}
+
+.modal-lista-errores {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--texto);
+}
+
+.modal-lista-errores li::marker {
+  color: var(--acento);
+}
+
+.modal-pie {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.9rem 1.25rem 1.15rem;
+  border-top: 1px solid var(--indigo);
+}
+
+.modal-boton-ok {
+  min-width: 4.75rem;
+  min-height: 40px;
+  padding: 0.5rem 1.35rem;
+  background-color: var(--acento);
+  color: var(--fondo);
+}
+
+.modal-boton-ok:hover {
+  background-color: var(--acento-hover);
+}
+
+/* [PIE DE PÁGINA - TODAS LAS PÁGINAS] */
 .pie-pagina {
   background-color: var(--fondo);
   border-top: 1px solid var(--indigo);
@@ -667,6 +847,7 @@ strong {
   font-size: 0.9375rem;
 }
 
+/* [CELULAR Y TABLET - TODO EL SITIO] */
 @media (max-width: 860px) {
 
   .hero-inicio,
@@ -688,7 +869,8 @@ strong {
 
   .rejilla-bloques,
   .rejilla-dos,
-  .flujo-ramas {
+  .flujo-ramas,
+  .grupos-seleccion {
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
@@ -704,6 +886,7 @@ strong {
   }
 }
 
+/* [TODO EL SITIO - MOVIMIENTO REDUCIDO] */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

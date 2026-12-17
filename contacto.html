@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 
+<!-- [CONFIGURACIÓN Y ENLACE AL CSS] -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +11,10 @@
 </head>
 
 <body>
+  <!-- [ENLACE SALTAR AL CONTENIDO] -->
   <a class="enlace-saltar" href="#contenido-principal">Saltar al contenido principal</a>
 
+  <!-- [BARRA SUPERIOR - LOGO Y MENÚ DE NAVEGACIÓN] -->
   <header class="encabezado">
     <div class="contenedor encabezado-interior">
       <a class="marca" href="index.html">Portafolio de Oscar</a>
@@ -29,6 +32,7 @@
   </header>
 
   <main id="contenido-principal" class="contenedor">
+    <!-- [CONTACTO - PRESENTACIÓN] -->
     <section class="bloque-bienvenida" aria-labelledby="titulo-contacto">
       <span class="etiqueta-categoria">Contacto</span>
       <h1 id="titulo-contacto">Hablemos</h1>
@@ -37,6 +41,7 @@
       </p>
     </section>
 
+    <!-- [CONTACTO - FORMULARIO DE SOLICITUD POR CORREO] -->
     <section class="seccion-separada" aria-labelledby="titulo-formulario">
       <h2 id="titulo-formulario">Solicitar información</h2>
 
@@ -46,6 +51,7 @@
           class="formulario-contacto"
           action="mailto:oscarsingo20004@gmail.com"
           method="GET"
+          novalidate
         >
           <div class="campo-formulario">
             <label class="etiqueta-campo" for="nombre-contacto">Nombre</label>
@@ -89,9 +95,82 @@
             ></textarea>
           </div>
 
+          <!-- [CONTACTO - GRUPOS CHOICE Y CHECKBOX] -->
+          <div class="grupos-seleccion">
+            <fieldset class="grupo-opciones">
+              <legend class="etiqueta-campo">Choice — Motivo de contacto</legend>
+              <div class="lista-opciones">
+                <label class="opcion-seleccion" for="motivo-cotizacion">
+                  <input
+                    type="radio"
+                    id="motivo-cotizacion"
+                    name="motivo"
+                    value="Cotización de proyecto"
+                  >
+                  <span>Cotización de proyecto</span>
+                </label>
+
+                <label class="opcion-seleccion" for="motivo-laboral">
+                  <input
+                    type="radio"
+                    id="motivo-laboral"
+                    name="motivo"
+                    value="Oportunidad laboral o pasantía"
+                  >
+                  <span>Oportunidad laboral o pasantía</span>
+                </label>
+
+                <label class="opcion-seleccion" for="motivo-general">
+                  <input
+                    type="radio"
+                    id="motivo-general"
+                    name="motivo"
+                    value="Consulta general"
+                  >
+                  <span>Consulta general</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="grupo-opciones">
+              <legend class="etiqueta-campo">Checkbox — Áreas de interés</legend>
+              <div class="lista-opciones">
+                <label class="opcion-seleccion" for="interes-web">
+                  <input
+                    type="checkbox"
+                    id="interes-web"
+                    name="intereses"
+                    value="Desarrollo web"
+                  >
+                  <span>Desarrollo web</span>
+                </label>
+
+                <label class="opcion-seleccion" for="interes-datos">
+                  <input
+                    type="checkbox"
+                    id="interes-datos"
+                    name="intereses"
+                    value="Análisis de datos"
+                  >
+                  <span>Análisis de datos</span>
+                </label>
+
+                <label class="opcion-seleccion" for="interes-prototipos">
+                  <input
+                    type="checkbox"
+                    id="interes-prototipos"
+                    name="intereses"
+                    value="Prototipos y diseño digital"
+                  >
+                  <span>Prototipos y diseño digital</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
           <div class="grupo-enlaces acciones-formulario">
             <button class="boton-principal boton-enviar" type="submit">
-              Solicitar información por correo
+              Enviar
             </button>
             <span class="nota-boton">
               Abrirá la aplicación de correo de tu dispositivo con los datos escritos arriba.
@@ -103,6 +182,7 @@
       </div>
     </section>
 
+    <!-- [CONTACTO - TARJETA DE GITHUB] -->
     <section aria-labelledby="titulo-github">
       <h2 id="titulo-github">Código y repositorios</h2>
 
@@ -126,12 +206,48 @@
     </section>
   </main>
 
+  <!-- [PIE DE PÁGINA] -->
   <footer class="pie-pagina">
     <div class="contenedor">
       <p>&copy; 2026 Oscar Singo — Estudiante de Negocios Digitales.</p>
     </div>
   </footer>
 
+  <!-- [CONTACTO - MODAL DE ERRORES DE VALIDACIÓN] -->
+  <div
+    id="modal-error"
+    class="modal-fondo"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-error-titulo"
+    hidden
+  >
+    <div class="modal-caja">
+      <div class="modal-encabezado">
+        <h2 id="modal-error-titulo" class="modal-titulo">Error</h2>
+        <button
+          type="button"
+          id="modal-cerrar-x"
+          class="modal-cerrar"
+          aria-label="Cerrar ventana de error"
+        >
+          &times;
+        </button>
+      </div>
+
+      <div class="modal-cuerpo">
+        <ul id="lista-errores" class="modal-lista-errores"></ul>
+      </div>
+
+      <div class="modal-pie">
+        <button type="button" id="modal-boton-ok" class="boton-principal boton-enviar modal-boton-ok">
+          ok
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- [CONTACTO - SCRIPT DEL FORMULARIO] -->
   <script src="js/contacto.js"></script>
 </body>
 
